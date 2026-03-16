@@ -1,0 +1,86 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "price": 249.99,
+    "category": "electronics",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+  },
+  {
+    "id": "prod_002",
+    "name": "Slim Fit Cotton T-Shirt",
+    "price": 22.3,
+    "category": "fashion",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879_.jpg"
+  },
+  {
+    "id": "prod_003",
+    "name": "Smart Fitness Tracker",
+    "price": 89.5,
+    "category": "sports",
+    "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_.jpg"
+  },
+  {
+    "id": "prod_004",
+    "name": "Stainless Steel Water Bottle",
+    "price": 18.99,
+    "category": "sports",
+    "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_.jpg"
+  },
+  {
+    "id": "prod_005",
+    "name": "Minimalist Desk Lamp",
+    "price": 64,
+    "category": "home",
+    "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg"
+  },
+  {
+    "id": "prod_006",
+    "name": "Ceramic Coffee Mug Set",
+    "price": 35,
+    "category": "home",
+    "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_.jpg"
+  },
+  {
+    "id": "prod_007",
+    "name": "Gaming Monitor 32-inch",
+    "price": 399,
+    "category": "electronics",
+    "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_.jpg"
+  },
+  {
+    "id": "prod_008",
+    "name": "Leather Backpack",
+    "price": 120,
+    "category": "fashion",
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg"
+  },
+  {
+    "id": "prod_009",
+    "name": "Vitamin C Face Serum",
+    "price": 29,
+    "category": "beauty",
+    "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_.jpg"
+  },
+  {
+    "id": "prod_010",
+    "name": "Premium Blender",
+    "price": 210,
+    "category": "home",
+    "image": "https://fakestoreapi.com/img/61SBM3M2v7L._AC_SX679_.jpg"
+  },
+  {
+    "id": "prod_011",
+    "name": "Bluetooth Speaker",
+    "price": 75,
+    "category": "electronics",
+    "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_.jpg"
+  },
+  {
+    "id": "prod_012",
+    "name": "Running Shoes",
+    "price": 140,
+    "category": "fashion",
+    "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2.jpg"
+  }
+]
